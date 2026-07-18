@@ -1,0 +1,48 @@
+# HTTP Recon Tool
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Security](https://img.shields.io/badge/Security-Reconnaissance-red)
+![License](https://img.shields.io/badge/License-MIT-blue)
+
+A professional HTTP reconnaissance tool built in Java for analyzing web server configurations, extracting HTTP headers, and identifying security misconfigurations in target web applications.
+
+---
+
+## Overview
+
+HTTP Recon Tool performs passive reconnaissance against web targets by analyzing HTTP response headers. It identifies server technologies, detects missing security controls, and generates detailed reports — making it a valuable tool in the information gathering phase of a penetration test.
+
+---
+
+## Features
+
+- HTTP response code analysis
+- Full HTTP header enumeration
+- Server technology fingerprinting
+- Security header compliance checking
+- Automated vulnerability flagging
+- Detailed report generation
+
+---
+
+## Security Headers Analyzed
+
+| Header | Purpose | Risk if Missing |
+|--------|---------|-----------------|
+| X-Frame-Options | Prevents clickjacking | High |
+| X-XSS-Protection | Mitigates XSS attacks | High |
+| Strict-Transport-Security | Enforces HTTPS | Critical |
+| Content-Security-Policy | Controls resource loading | High |
+| X-Content-Type-Options | Prevents MIME sniffing | Medium |
+
+---
+
+## Installation
+
+### Prerequisites
+- Java JDK 11 or higher
+- Git
+
+### Clone the repository
+
+

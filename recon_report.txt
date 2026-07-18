@@ -1,0 +1,22 @@
+HTTP Recon Report
+Target: http://scanme.nmap.org
+Response Code: 200
+----------------------------
+
+--- Headers Found ---
+Transfer-Encoding: [chunked]
+Keep-Alive: [timeout=5, max=100]
+Accept-Ranges: [bytes]
+null: [HTTP/1.1 200 OK]
+Server: [Apache/2.4.7 (Ubuntu)]
+Connection: [Keep-Alive]
+Vary: [Accept-Encoding]
+Date: [Wed, 27 May 2026 09:15:20 GMT]
+Content-Type: [text/html]
+
+--- Security Header Check ---
+[MISSING]  X-Frame-Options --> VULNERABLE
+[MISSING]  X-XSS-Protection --> VULNERABLE
+[MISSING]  Strict-Transport-Security --> VULNERABLE
+[MISSING]  Content-Security-Policy --> VULNERABLE
+[MISSING]  X-Content-Type-Options --> VULNERABLE
