@@ -1,16 +1,10 @@
-# HTTP Recon Tool
+# HTTPReconTool
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Security](https://img.shields.io/badge/Security-Reconnaissance-red)
-![License](https://img.shields.io/badge/License-MIT-blue)
-
-A professional HTTP reconnaissance tool built in Java for analyzing web server configurations, extracting HTTP headers, and identifying security misconfigurations in target web applications.
-
----
-
-## Overview
-
-HTTP Recon Tool performs passive reconnaissance against web targets by analyzing HTTP response headers. It identifies server technologies, detects missing security controls, and generates detailed reports — making it a valuable tool in the information gathering phase of a penetration test.
+A Java-based HTTP reconnaissance tool designed for 
+the information gathering phase of penetration testing 
+engagements. The tool performs passive reconnaissance 
+by analyzing HTTP response headers to identify server 
+technologies and security misconfigurations.
 
 ---
 
@@ -19,30 +13,59 @@ HTTP Recon Tool performs passive reconnaissance against web targets by analyzing
 - HTTP response code analysis
 - Full HTTP header enumeration
 - Server technology fingerprinting
-- Security header compliance checking
+- Security header compliance testing
 - Automated vulnerability flagging
-- Detailed report generation
+- Detailed report generation to recon_report.txt
 
 ---
 
-## Security Headers Analyzed
+## Requirements
 
-| Header | Purpose | Risk if Missing |
-|--------|---------|-----------------|
-| X-Frame-Options | Prevents clickjacking | High |
-| X-XSS-Protection | Mitigates XSS attacks | High |
-| Strict-Transport-Security | Enforces HTTPS | Critical |
-| Content-Security-Policy | Controls resource loading | High |
-| X-Content-Type-Options | Prevents MIME sniffing | Medium |
+- Java JDK 11+
+- Git
 
 ---
 
 ## Installation
 
-### Prerequisites
-- Java JDK 11 or higher
-- Git
+git clone https://github.com/is-muriuki/HTTPReconTool.git
+cd HTTPReconTool
+javac HTTPRecon.java
+java HTTPRecon
 
-### Clone the repository
+---
+
+## Security Headers Tested
+
+| Header                    | Risk if Missing |
+|---------------------------|-----------------|
+| X-Frame-Options           | Clickjacking    |
+| X-XSS-Protection          | XSS Attacks     |
+| Strict-Transport-Security | MITM Attacks    |
+| Content-Security-Policy   | Data Injection  |
+| X-Content-Type-Options    | MIME Sniffing   |
+
+---
+
+## Methodology
+
+Follows OWASP Testing Guide OTG-INFO-002 for HTTP
+header analysis and information gathering.
+
+---
+
+## Disclaimer
+
+This tool is intended for authorized security testing
+only. Always obtain written permission before testing
+any system you do not own. Unauthorized use is illegal.
+
+---
+
+## Author
+
+Isaac Muriuki
+Penetration Tester | Security Researcher
+GitHub: https://github.com/is-muriuki
 
 
